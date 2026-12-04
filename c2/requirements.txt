@@ -1,0 +1,1 @@
+# Solo stdlib — Cloud Run necesita este archivo (aunque esté vacío)
