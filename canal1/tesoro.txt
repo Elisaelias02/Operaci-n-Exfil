@@ -1,0 +1,5 @@
+# ARCHIVO SEÑUELO DEL LABORATORIO — no son datos reales
+nomina_confidential.csv
+accesos_vpn.txt
+respaldo_claves.txt
+plan_expansion_2027.pdf
